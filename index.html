@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Important SEO Meta Tags -->
+    <title>Live Gurbani from Sri Harmandir Sahib | SGPC Official Stream</title>
+    <meta name="description" content="Listen to the official live Gurbani stream from Sri Harmandir Sahib (Golden Temple), Amritsar. SGPC live kirtan and Gurbani 24/7." />
+    <meta name="keywords" content="live gurbani, live kirtan, golden temple live, sri harmandir sahib, sgpc live, gurbani stream, harmandir sahib live" />
+    
+    <!-- Open Graph Tags for Social Media Sharing -->
+    <meta property="og:title" content="Live Gurbani from Sri Harmandir Sahib - SGPC Official Stream" />
+    <meta property="og:description" content="Listen to the divine live Gurbani stream from the Golden Temple, Amritsar. Official SGPC broadcast." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yourdomain.com" />
+    <meta property="og:image" content="https://yourdomain.com/golden-temple-og.jpg" />
+    
+    <!-- Schema Markup for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Live Gurbani from Sri Harmandir Sahib",
+      "description": "Official SGPC live stream of Gurbani and Kirtan from the Golden Temple, Amritsar.",
+      "url": "https://yourdomain.com",
+      "about": {
+        "@type": "Place",
+        "name": "Sri Harmandir Sahib",
+        "address": "Amritsar, Punjab, India"
+      }
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(145deg, #0f0c29, #302b63, #24243e);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 720px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-radius: 32px;
+            padding: 45px 35px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.6);
+            animation: fadeIn 0.8s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .logo {
+            font-size: 52px;
+            margin-bottom: 8px;
+        }
+        
+        h1 {
+            font-size: 30px;
+            font-weight: 700;
+            margin-bottom: 4px;
+            background: linear-gradient(135deg, #f6d365, #fda085);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            font-size: 17px;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 8px;
+            font-weight: 300;
+        }
+        
+        .location-badge {
+            display: inline-block;
+            background: rgba(255, 215, 0, 0.12);
+            color: #f6d365;
+            font-size: 13px;
+            padding: 4px 18px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 215, 0, 0.15);
+            margin-bottom: 25px;
+        }
+        
+        .status {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-size: 14px;
+            color: #4ade80;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+        
+        .status-dot {
+            width: 10px;
+            height: 10px;
+            background: #4ade80;
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+            box-shadow: 0 0 15px rgba(74, 222, 128, 0.3);
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(0.8); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        
+        .player-wrapper {
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 20px;
+            padding: 25px 20px 20px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        
+        .player-wrapper audio {
+            width: 100%;
+            border-radius: 12px;
+            outline: none;
+        }
+        
+        /* Custom audio player styling */
+        .player-wrapper audio::-webkit-media-controls-panel {
+            background: rgba(255, 255, 255, 0.05);
+        }
+        
+        .player-wrapper audio::-webkit-media-controls-current-time-display,
+        .player-wrapper audio::-webkit-media-controls-time-remaining-display {
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .player-info {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 12px;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.4);
+        }
+        
+        .player-info .icon {
+            font-size: 16px;
+        }
+        
+        .timing-section {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 16px;
+            padding: 18px 20px;
+            margin: 20px 0 18px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .timing-section h3 {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: rgba(255, 255, 255, 0.4);
+            margin-bottom: 12px;
+            font-weight: 400;
+        }
+        
+        .timing-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 8px;
+        }
+        
+        .timing-item {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.85);
+            padding: 6px 0;
+        }
+        
+        .timing-item .label {
+            display: block;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: rgba(255, 255, 255, 0.3);
+            margin-bottom: 2px;
+        }
+        
+        .footer {
+            margin-top: 25px;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.25);
+            line-height: 1.6;
+        }
+        
+        .footer a {
+            color: rgba(255, 255, 255, 0.4);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer a:hover {
+            color: #f6d365;
+        }
+        
+        .footer .divider {
+            margin: 0 8px;
+            color: rgba(255, 255, 255, 0.15);
+        }
+        
+        @media (max-width: 480px) {
+            .container { padding: 28px 18px; }
+            h1 { font-size: 22px; }
+            .subtitle { font-size: 14px; }
+            .timing-grid { grid-template-columns: 1fr 1fr; }
+            .player-wrapper { padding: 15px 12px 12px; }
+            .logo { font-size: 40px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- Logo -->
+        <div class="logo">🪷</div>
+        
+        <!-- Title -->
+        <h1>Live Gurbani Stream</h1>
+        <p class="subtitle">From Sri Harmandir Sahib</p>
+        <div class="location-badge">📍 Golden Temple, Amritsar</div>
+        
+        <!-- Live Status -->
+        <div class="status">
+            <span class="status-dot"></span>
+            LIVE NOW &bull; SGPC Official Broadcast
+        </div>
+        
+        <!-- AUDIO PLAYER - Your SGPC Stream -->
+        <div class="player-wrapper">
+            <audio id="audio_1" style="width: 100%; padding: 0;" preload="none" controls="controls">
+                <source src="https://live.sgpc.net:8443/; nocache=889869" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            
+            <div class="player-info">
+                <span class="icon">🎵</span>
+                Click play to begin listening
+                <span class="icon">🎧</span>
+            </div>
+        </div>
+        
+        <!-- Daily Timings -->
+        <div class="timing-section">
+            <h3>📿 Daily Program Timings (IST)</h3>
+            <div class="timing-grid">
+                <div class="timing-item">
+                    <span class="label">Morning</span>
+                    3:00 AM
+                </div>
+                <div class="timing-item">
+                    <span class="label">Afternoon</span>
+                    12:00 PM
+                </div>
+                <div class="timing-item">
+                    <span class="label">Evening</span>
+                    10:00 PM
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            Official SGPC Live Stream &bull; Sri Harmandir Sahib
+            <br>
+            <a href="#">Privacy Policy</a>
+            <span class="divider">•</span>
+            <a href="#">Contact</a>
+            <span class="divider">•</span>
+            Made with 🙏
+        </div>
+        
+    </div>
+
+    <script>
+        // Optional: Handle audio events
+        const audio = document.getElementById('audio_1');
+        
+        audio.addEventListener('play', function() {
+            console.log('Gurbani stream is now playing');
+        });
+        
+        audio.addEventListener('error', function(e) {
+            console.log('Stream error. Please refresh or try again later.');
+        });
+    </script>
+
+</body>
+</html>
